@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+# 🚗 Office Cab Share App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A smart ride-sharing solution for office colleagues that reduces traffic, cost, and environmental impact.
 
-## Available Scripts
+## 🌟 Overview
 
-In the project directory, you can run:
+This is a React-based application that enables employees from the same organization to share their daily commute efficiently.
 
-### `npm start`
+Users can:
+- 📍 Add their home/drop locations on a map  
+- 🗺️ Visualize routes using OpenStreetMap  
+- 🤝 Get matched with colleagues having similar routes  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The system uses routing algorithms to identify users whose commute overlaps by **more than 75%**, making ride-sharing practical and efficient.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🚀 Why this matters
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- 🌱 Reduces carbon footprint  
+- 🚕 Minimizes office cab traffic  
+- 💸 Saves transportation costs  
+- 🧑‍🤝‍🧑 Encourages collaborative commuting  
 
-### `npm run build`
+This solution can be integrated into any organization's existing cab or ride-hailing system.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🧠 How it works
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Users input their location on the map  
+2. Routes are calculated using map APIs  
+3. Algorithm compares routes between users  
+4. Matches are created if route similarity ≥ 75%  
+5. Users can coordinate shared rides  
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🛠️ Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Frontend: React.js  
+- Maps: OpenStreetMap  
+- Routing Logic: Custom route-matching algorithm  
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## ⚙️ Getting Started
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Install dependencies
+```bash
+npm install
